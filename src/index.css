@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+/* 🎨 THEME VARIABLES */
+@theme {
+  --color-bg: #0b0e14;
+  --color-panel: #121826;
+  --color-accent: #6366f1;
+  --color-muted: #9ca3af;
+
+  --font-heading: "Space Grotesk", system-ui, sans-serif;
+  --font-body: "DM Sans", system-ui, sans-serif;
+}
+
+/* 🌍 GLOBAL BASE */
+@layer base {
+  body {
+    background-color: var(--color-bg);
+    color: rgb(243 244 246);
+    font-family: var(--font-body);
+  }
+}
